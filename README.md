@@ -8,6 +8,7 @@ A small, accessible weather app built with HTML, CSS, and JavaScript. Search for
 - Modern responsive dashboard with a condition icon and clear city overview
 - Shows temperature, feels-like temperature, humidity, wind, visibility, pressure, sunrise, and sunset
 - Includes a five-day forecast with daily high and low temperatures
+- Installable as a Progressive Web App (PWA) on supported browsers
 - Uses the free Open-Meteo weather and geocoding APIs; no API key is needed
 - Handles empty searches, unknown cities, and network errors
 - Works as a static web app in any modern browser

@@ -104,3 +104,11 @@ function showError(message) {
     errorMsg.classList.remove('hidden');
     weatherInfo.classList.add('hidden');
 }
+
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./service-worker.js').catch(() => {
+            // The app remains fully usable online if registration is unavailable.
+        });
+    });
+}
